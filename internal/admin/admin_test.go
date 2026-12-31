@@ -116,7 +116,18 @@ func tempSocket(t *testing.T) string {
 		t.Cleanup(func() { os.RemoveAll(short) })
 		dir = short
 	}
+	private(t, dir)
 	return filepath.Join(dir, "s.sock")
+}
+
+// private drops group and other write from dir. t.TempDir follows the umask, so
+// under 002 (Debians default for a users own group) it is group-writable, and
+// Serve rightly refuses to put its socket there.
+func private(t *testing.T, dir string) {
+	t.Helper()
+	if err := os.Chmod(dir, 0o755); err != nil {
+		t.Fatalf("chmod: %v", err)
+	}
 }
 
 func serveAt(t *testing.T, b Backend, socket string) CLI {
