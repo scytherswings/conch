@@ -6,8 +6,11 @@
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "^1.8.1",
-    "vitest": "^5.1.0",
-    "wrangler": "^4.161.0"
+    "@cloudflare/vitest-plugin": "^1.13.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  },
+  "overrides": {
+    "ws": "^8.23.4"
   }
 }

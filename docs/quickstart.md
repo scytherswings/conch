@@ -12,7 +12,7 @@ read [Deployment](deployment.md) after step 1.
 - **A Cloudflare account** (the free tier is enough) and one tunnel per service.
 - **A shared secret** — a long random string, the same value on every host. The
   arbiter uses it to authenticate every request.
-- **Go 1.26+** if you build from source, or the published container image.
+- **Go 1.27+** if you build from source, or the published container image.
 - **Kamal** only if you want the shipped deployment path. The supervisor itself
   is a single static binary and does not need Kamal.
 

@@ -1,7 +1,7 @@
 #!/bin/sh
 # Fleet security audit — read-only posture + patch-drift check for conch hosts.
 #
-#   deploy/security-audit andrew@host-a andrew@host-b
+#   deploy/security-audit you@host-a you@host-b
 #   TARGET_RUBY=4.0.10 deploy/security-audit $(cat ~/.conch-hosts)
 #
 # Prints one block per host and exits non-zero if any check FAILs, so it can run

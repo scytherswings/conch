@@ -6,7 +6,7 @@ when you change the code; read both before opening a pull request.
 
 ## Prerequisites
 
-- **Go 1.26+** — the supervisor and CLI.
+- **Go 1.27+** — the supervisor and CLI.
 - **Node 22+** and npm — the Cloudflare Worker and its tests.
 - **Docker** — only for the image build and for running the supervisor against a
   real daemon. The test suites do not need Docker or network access.
